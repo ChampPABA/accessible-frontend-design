@@ -1,0 +1,19 @@
+{
+  "name": "accessible-frontend-design",
+  "version": "1.0.0",
+  "description": "Create distinctive, accessible, production-grade frontend interfaces with WCAG AA compliance. Combines beautiful aesthetics with proper accessibility patterns.",
+  "author": {
+    "name": "ChampPABA",
+    "email": "aimilic@gmail.com"
+  },
+  "repository": "https://github.com/ChampPABA/accessible-frontend-design",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "design",
+    "accessibility",
+    "wcag",
+    "ui",
+    "ux"
+  ]
+}
