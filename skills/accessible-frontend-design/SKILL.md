@@ -152,6 +152,69 @@ export function Card({ title, description, onClick }: CardProps) {
 
 ---
 
+## UI States Patterns (MANDATORY)
+
+Every interactive component MUST handle all possible states. Plan these BEFORE implementation.
+
+### Empty State (Zero State)
+
+When there is no data to display, provide helpful guidance:
+
+- Friendly illustration or icon (decorative, aria-hidden="true")
+- Clear message explaining the empty state  
+- Primary CTA to take action
+- Never show a blank screen
+
+### Loading State
+
+Show progress while fetching data:
+
+- aria-busy="true" on container during load
+- aria-live="polite" for dynamic updates
+- Minimum display time: 300ms (prevent flash)
+- Skeleton > Spinner for content areas
+- Spinner acceptable for buttons/small areas
+
+### Success State
+
+Confirm successful actions clearly:
+
+- role="status" + aria-live="polite" for screen readers
+- Clear confirmation message
+- Visual indicator (checkmark, green color)
+- Auto-dismiss after 3-5 seconds (optional)
+- Suggest next action when appropriate
+
+### Error State
+
+Help users recover from errors:
+
+- aria-invalid="true" on invalid inputs
+- aria-describedby linking input to error message
+- role="alert" for important errors (announces immediately)
+- Actionable message (what went wrong + how to fix)
+- Retry button when applicable
+- Never just show "Error" - be specific
+
+### Disabled State
+
+Indicate non-interactive elements:
+
+- Visual difference (opacity, muted colors)
+- disabled attribute for native behavior
+- Explain WHY it is disabled when not obvious
+- cursor: not-allowed for visual hint
+
+### State Transitions
+
+Animate between states smoothly:
+
+- transition: opacity 200ms ease-in-out
+- Always respect prefers-reduced-motion
+- State flow: Empty -> Loading -> Success/Error -> Content
+
+---
+
 ## Design Tokens Integration
 
 When a project has `tokens.json` or `STYLE_GUIDE.md`, apply those specific values:

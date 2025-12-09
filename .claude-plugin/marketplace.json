@@ -1,0 +1,16 @@
+{
+  "name": "champpaba-plugins",
+  "owner": {
+    "name": "ChampPABA",
+    "email": "aimilic@gmail.com"
+  },
+  "description": "Collection of Claude Code plugins by ChampPABA - focused on accessible, production-grade frontend development",
+  "plugins": [
+    {
+      "name": "accessible-frontend-design",
+      "source": ".",
+      "description": "Create distinctive, accessible, production-grade frontend interfaces with WCAG AA compliance",
+      "version": "1.0.0"
+    }
+  ]
+}
