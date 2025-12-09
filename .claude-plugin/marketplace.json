@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "accessible-frontend-design",
-      "source": ".",
+      "source": "./",
       "description": "Create distinctive, accessible, production-grade frontend interfaces with WCAG AA compliance",
       "version": "1.0.0"
     }
